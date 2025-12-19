@@ -8,6 +8,10 @@ const todos = [
 
 function getCompletedTodo(todos) {
   // Start coding here
+  let completedTodos = todos.filter((todo) => todo.completed === true)
+  console.log(completedTodos);
+  
+  return completedTodos;
 }
 
 getCompletedTodo(todos);
